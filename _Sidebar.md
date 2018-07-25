@@ -1,3 +1,0 @@
-Credit 
-* [[Home]]
- * [[Store Listing]]
