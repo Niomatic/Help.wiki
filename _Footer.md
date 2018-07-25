@@ -1,3 +1,1 @@
-[Niomatic Official Website](https://niomatic.com/)
-
-[Twitter](https://twitter.com/NiomaticInc)
+[Niomatic Official Website](https://niomatic.com/)  |  [Twitter](https://twitter.com/NiomaticInc)
