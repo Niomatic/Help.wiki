@@ -1,4 +1,4 @@
-# An overview of the Niomatic environment
+# Niomatic IDE
 ## The logic Design and applet implementation process in the Back Panel
 the processes and applet's Logic is designed in Back Panel. Drag & Drop on this page can be used to add blocks from the bottom menu. To connect the output data of a block to another block input, drag the corresponding pin and connect it to the destination pin.
 
