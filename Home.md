@@ -3,6 +3,9 @@
 Niomatic, the meaning of "n Input Output self-perform" is an Android-based platform for a visual programming language from NIO Group. This platform performs to execute on low power consumption and limited resource hardware applications.
 The latest version of Niomatic is Niomatic SDK 2018 and Runtime 2018.
 
+[Applet development application (Niomatic IDE)](https://play.google.com/store/apps/details?id=nio.sdk&hl=en_US)
+[Applet Run App for Users (Runtime)](https://play.google.com/store/apps/details?id=nio.runtime&hl=en_US)
+
 **"N Input Output self-perform"** mostly known as Niomatic is a free android base mobile-application to create small built-in applications called applets in order to graphically make programs by drag & drop instead of coding. The latest version of Niomatic is Niomatic SDK 2018 and Runtime 2018.
 Nio includes built-in support for hardware such as an ARM, ARM-v7, ARM-v8, X86, X64, MIPS with a large number of device-specific blocks for such hardware.
 ## Structure
