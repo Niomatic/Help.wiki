@@ -14,6 +14,10 @@ The latest version of Niomatic is Niomatic SDK 2018 and Runtime 2018.
 
 **"N Input Output self-perform"** mostly known as Niomatic is a free android base mobile-application to create small built-in applications called applets in order to graphically make programs by drag & drop instead of coding. The latest version of Niomatic is Niomatic SDK 2018 and Runtime 2018.
 Nio includes built-in support for hardware such as an ARM, ARM-v7, ARM-v8, X86, X64, MIPS with a large number of device-specific blocks for such hardware.
+
+## What is visual programming?
+ If you're a visual learner, or if you wonder how visual and auditory information is translated into the language of computers, graphical programming might be for you. The graphical approach to programming allows a computer to process spatial representations in two or more dimensions. In contrast to text-based programming, which uses lines of code, graphical programming replaces text with pictures or symbols of physical things. 
+
 ## Structure
 _Causality flow programming_
 This application has designed in the field of graphical programming based on cause-effect relationship. The technical field of this invention is the computer and electrical engineering reaching much more uses in other engineering fields such as control and Instrumentation engineering, chemistry and agriculture.
