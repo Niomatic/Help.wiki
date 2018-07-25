@@ -1,4 +1,4 @@
 - [[Home]]
-- Introduction:
+### Introduction:
   - [[Store Listing]]
   - [[Trigger Flow]]
