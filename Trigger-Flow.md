@@ -23,6 +23,11 @@ The program structure is based on the implementation of the blocks due to the in
 
 The program consists of two sections: Back Panel and Front Panel. Designation of all parts of the software is created by putting blocks and connecting connectors together and the user interface is designed and built in the Front Panel.
 
+![Block presentation structure]( https://raw.githubusercontent.com/Niomatic/Help/master/help/images/one-block-nio.png )
+Each occurrence invoked by environmental factors, system processes, or the user flows into the program, activates a chain of occurrences that follows an independent process of data flow. The complexity of data management and the implementation process is one of the strengths in Nio's architecture.
+
+## The structure of a simple program consists of three blocks
+![The structure of a simple program consists of three blocks](https://raw.githubusercontent.com/Niomatic/Help/master/help/images/process-3-blocks.png)
 
 
 
