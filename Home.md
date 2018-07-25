@@ -8,6 +8,10 @@ The latest version of Niomatic is Niomatic SDK 2018 and Runtime 2018.
 
 [Applet Run App for Users (Runtime)](https://play.google.com/store/apps/details?id=nio.runtime&hl=en_US)
 
+
+![applet design in android 3 layers](https://raw.githubusercontent.com/Niomatic/Help/master/help/images/3layers-design-applets.png)
+
+
 **"N Input Output self-perform"** mostly known as Niomatic is a free android base mobile-application to create small built-in applications called applets in order to graphically make programs by drag & drop instead of coding. The latest version of Niomatic is Niomatic SDK 2018 and Runtime 2018.
 Nio includes built-in support for hardware such as an ARM, ARM-v7, ARM-v8, X86, X64, MIPS with a large number of device-specific blocks for such hardware.
 ## Structure
