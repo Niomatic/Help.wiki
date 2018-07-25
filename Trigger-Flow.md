@@ -29,5 +29,6 @@ Each occurrence invoked by environmental factors, system processes, or the user 
 ## The structure of a simple program consists of three blocks
 ![The structure of a simple program consists of three blocks](https://raw.githubusercontent.com/Niomatic/Help/master/help/images/process-3-blocks.png)
 
-
+## Trigger Resources
+![Trigger Resources](https://raw.githubusercontent.com/Niomatic/Help/master/help/images/trigger-resources.png)
 
