@@ -1,3 +1,3 @@
 Credit 
 * [[Home]]
-+ [[Store Listing]]
++ * [[Store Listing]]
